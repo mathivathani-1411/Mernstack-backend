@@ -19,6 +19,7 @@ mongoose
 // Auth routes (login / register)
 app.use("/api", require("./routes/authRoutes"));
 
+
 // Courses + quiz + certificate
 app.use("/api/courses", require("./routes/courseRoutes"));
 
